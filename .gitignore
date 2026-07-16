@@ -1,0 +1,31 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Python and IDE state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Downloaded data, generated features, model checkpoints, and backtest outputs
+data/
+csv_data/
+artifacts/
+models/
+*.parquet
+*_results*.csv
+all_*_data*.csv
+performance_*.png
+gamma_optimization_results.csv
+temp_gamma_config.json
+
+# Legacy local input and repair files
+VIX_manual.csv
+MOVE_manual.csv
+all_monthly_market_data_REPAIRED.csv

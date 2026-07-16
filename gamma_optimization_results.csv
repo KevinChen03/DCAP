@@ -1,7 +1,0 @@
-﻿Hypothesis,GAMMA_GOLDILOCKS,GAMMA_OVERHEATING,GAMMA_STAGFLATION,GAMMA_RECESSION,GAMMA_CRISIS,年化收益率,年化波动率,夏普比率,索提诺比率,最大回撤
-Hypothesis_01_Standard,0.1,0.3,0.7,0.6,0.9,8.92%,7.77%,0.89,1.85,-10.89%
-Hypothesis_02_More_Aggressive,0.05,0.25,0.6,0.5,0.8,8.92%,7.77%,0.89,1.85,-10.89%
-Hypothesis_03_Grid_Search_Test,0.1,0.3,0.7,0.6,0.9,8.92%,7.77%,0.89,1.85,-10.89%
-Hypothesis_03_Grid_Search_Test,0.1,0.35,0.7,0.6,0.9,8.92%,7.77%,0.89,1.85,-10.89%
-Hypothesis_03_Grid_Search_Test,0.15,0.3,0.7,0.6,0.9,8.92%,7.77%,0.89,1.85,-10.89%
-Hypothesis_03_Grid_Search_Test,0.15,0.35,0.7,0.6,0.9,8.92%,7.77%,0.89,1.85,-10.89%

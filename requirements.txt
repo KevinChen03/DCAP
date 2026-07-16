@@ -1,0 +1,9 @@
+cvxpy>=1.5,<2
+fredapi>=0.5,<1
+matplotlib>=3.8,<4
+numpy>=1.26,<3
+pandas>=2.1,<3
+pyarrow>=14,<20
+pytorch-tcn>=1.2,<2
+torch>=2.2,<3
+yfinance>=0.2,<1
